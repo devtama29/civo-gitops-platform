@@ -11,6 +11,11 @@ terraform {
       source  = "hashicorp/helm"
       version = "~> 2.16"
     }
+
+    random = {
+      source = "hashicorp/random"
+      version = "~> 3.6"
+    }
   }
 }
 
